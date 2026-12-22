@@ -179,4 +179,4 @@ Use conventional commits:
 
 ---
 
-*Shared sections (Session Management, Foundational Rules, Voice, Research Protocol, etc.) live in the global `~/.claude/CLAUDE.md` and apply automatically to all projects.*
+*Shared sections (Session Management, Foundational Rules, Research Protocol, etc.) live in the global `~/.claude/CLAUDE.md` and apply automatically to all projects. The voice rules are in `~/Documents/Work/CoreContext/3_Voice/voice_canon.md`; read it before writing in Dan's voice.*
