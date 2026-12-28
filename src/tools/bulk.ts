@@ -19,7 +19,7 @@ export const BulkOperationsSchema = z.discriminatedUnion("action", [
 				z.object({
 					email_address: z.string().describe("Subscriber email (required)"),
 					first_name: z.string().optional(),
-					fields: z.record(z.string()).optional(),
+					fields: z.record(z.string(), z.string()).optional(),
 				}),
 			)
 			.min(1)
