@@ -56,13 +56,16 @@ export const ManageSubscribersSchema = z.discriminatedUnion("action", [
 			.array(z.string())
 			.describe("Tag names to apply (created if they don't exist)")
 			.optional(),
-		fields: z.record(z.string()).describe("Custom field key-value pairs").optional(),
+		fields: z.record(z.string(), z.string()).describe("Custom field key-value pairs").optional(),
 	}),
 	z.object({
 		action: z.literal("update"),
 		id: z.coerce.number().int().positive().describe("Subscriber ID (required)"),
 		first_name: z.string().describe("Updated first name").optional(),
-		fields: z.record(z.string()).describe("Custom field key-value pairs to update").optional(),
+		fields: z
+			.record(z.string(), z.string())
+			.describe("Custom field key-value pairs to update")
+			.optional(),
 	}),
 	z.object({
 		action: z.literal("unsubscribe"),
